@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+      integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./assets/CSS/style.css" />
+
+    <title>PRODUCT-XHR-01</title>
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-10 offset-md-1">
+          <div class="card  shadow-lg border border-danger mt-4 bg-transparent text-black border-light">
+            <div class="card-header text-center "><h2><i class="fa-solid fa-cart-shopping"></i>PRODUCT</h2></div>
+            <div class="card-body">
+            <form class="form-group p-3" id="productForm">
+              <div class="row">
+                <div class="col-md-6">
+                  <div>
+                    <label class="font-weight-bold" for="title">Title*</label>
+                    <input required type="text"  class="form-control" id="title" />
+                  </div>
+                  <div>
+                    <label class="font-weight-bold" for="body">Price*</label>
+                    <input required
+                      name=""
+                      id="price"
+                      class="form-control"
+                    ></input>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div>
+                    <label class="font-weight-bold" for="body">Category*</label>
+                    <input required
+                      name=""
+                      id="category"
+                      class="form-control"
+                    ></input>
+                  </div>
+                </div>
+              </div>
+             
+              <div>
+                <label class="font-weight-bold" for="body">Description*</label>
+                <textarea required
+                  name=""
+                  id="description"
+                  class="form-control"
+                ></textarea>
+              </div>
+             
+              <div>
+                <label class="font-weight-bold" for="body">Image*</label>
+                <input required
+                  name=""
+                  id="image"
+                  class="form-control"
+                ></input>
+              </div>
+              
+              <button class="btn btn-primary btn-sm btn-block mt-2" id="addbt">
+                Add User
+              </button>
+              <button
+                type="button"
+                class="btn btn-primary btn-sm btn-block mt-2 d-none"
+                id="updatId"
+              >
+                Update User
+              </button>
+            </form>
+          </div>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-5" id="productContainer">
+   
+    </div>
+
+    <div class="spinner d-none" id="spinner">
+      <div class="spinner-border text-primary" role="status">
+        <span class="visually-hidden"></span>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+    <script src="./assets/JS/app.js"></script>
+  </body>
+</html>
+

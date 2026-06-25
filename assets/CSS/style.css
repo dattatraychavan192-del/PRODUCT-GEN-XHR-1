@@ -1,0 +1,43 @@
+
+body{
+    min-height: 100vh;
+    background-image: url("../IMAGE/3d-supermarket-cart-shopping-bags-blank-banner-background-vector-realistic-illustration-pink-shop-trolley-goods-retail-business-online-store-promo-flyer-sale-discount-a.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+.card-header h2{
+    height: 45px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+
+
+.card-body{
+    background: rgba(255,255,255,0.05) !important;
+    backdrop-filter: blur(40px);
+    -webkit-backdrop-filter: blur(40px);
+   
+    
+}
+.card-body img {
+    width: 250px;
+    height: 300px;
+    
+  }
+
+.spinner{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+}
